@@ -31,6 +31,33 @@
 [BT EVENT] Connection state: 2
 [PCM] 0 B/3011ms | 0 B/s | Callbacks: 0 | Max gap: 0 ms | Last audio: 11364 ms ago | Rate: 44100 Hz | BT: 2 | Audio: 0 | Heap: 63788 | Min heap: 49460
 
+
+## connected to Macbook via bluetooth
+
+BT EVENT] Audio state: 1
+[PCM] 167936 B/3011ms | 55774 B/s | Callbacks: 41 | Max gap: 595445 ms | Last audio: 17 ms ago | Rate: 44100 Hz | BT: 2 | Audio: 1 | Heap: 62916 | Min heap: 49460
+[PCM] 421888 B/3011ms | 140115 B/s | Callbacks: 103 | Max gap: 89 ms | Last audio: 15 ms ago | Rate: 44100 Hz | BT: 2 | Audio: 1 | Heap: 62916 | Min heap: 49460
+[PCM] 409600 B/3011ms | 136034 B/s | Callbacks: 100 | Max gap: 91 ms | Last audio: 33 ms ago | Rate: 44100 Hz | BT: 2 | Audio: 1 | Heap: 62916 | Min heap: 49460
+[PCM] 409600 B/3011ms | 136034 B/s | Callbacks: 100 | Max gap: 90 ms | Last audio: 29 ms ago | Rate: 44100 Hz | BT: 2 | Audio: 1 | Heap: 62916 | Min heap: 49460
+[PCM] 413696 B/3011ms | 137394 B/s | Callbacks: 101 | Max gap: 91 ms | Last audio: 53 ms ago | Rate: 44100 Hz | BT: 2 | Audio: 1 | Heap: 61888 | Min heap: 49460
+[PCM] 430080 B/3011ms | 142836 B/s | Callbacks: 105 | Max gap: 103 ms | Last audio: 25 ms ago | Rate: 44100 Hz | BT: 2 | Audio: 1 | Heap: 62916 | Min heap: 49460
+[PCM] 421888 B/3011ms | 140115 B/s | Callbacks: 103 | Max gap: 90 ms | Last audio: 12 ms ago | Rate: 44100 Hz | BT: 2 | Audio: 1 | Heap: 62916 | Min heap: 49460
+[PCM] 413696 B/3011ms | 137394 B/s | Callbacks: 101 | Max gap: 89 ms | Last audio: 1 ms ago | Rate: 44100 Hz | BT: 2 | Audio: 1 | Heap: 61864 | Min heap: 49460
+[PCM] 417792 B/3011ms | 138755 B/s | Callbacks: 102 | Max gap: 79 ms | Last audio: 14 ms ago | Rate: 44100 Hz | BT: 2 | Audio: 1 | Heap: 62916 | Min heap: 49460
+[PCM] 417792 B/3011ms | 138755 B/s | Callbacks: 102 | Max gap: 90 ms | Last audio: 48 ms ago | Rate: 44100 Hz | BT: 2 | Audio: 1 | Heap: 62916 | Min heap: 49460
+[PCM] 417792 B/3012ms | 138709 B/s | Callbacks: 102 | Max gap: 90 ms | Last audio: 24 ms ago | Rate: 44100 Hz | BT: 2 | Audio: 1 | Heap: 62916 | Min heap: 49460
+[PCM] 409600 B/3010ms | 136079 B/s | Callbacks: 100 | Max gap: 79 ms | Last audio: 46 ms ago | Rate: 44100 Hz | BT: 2 | Audio: 1 | Heap: 62916 | Min heap: 49460
+[PCM] 425984 B/3011ms | 141475 B/s | Callbacks: 104 | Max gap: 88 ms | Last audio: 20 ms ago | Rate: 44100 Hz | BT: 2 | Audio: 1 | Heap: 62916 | Min heap: 49460
+[PCM] 421888 B/3012ms | 140069 B/s | Callbacks: 103 | Max gap: 90 ms | Last audio: 2 ms ago | Rate: 44100 Hz | BT: 2 | Audio: 1 | Heap: 62916 | Min heap: 49460
+[PCM] 409600 B/3011ms | 136034 B/s | Callbacks: 100 | Max gap: 101 ms | Last audio: 29 ms ago | Rate: 44100 Hz | BT: 2 | Audio: 1 | Heap: 62916 | Min heap: 49460
+[PCM] 421888 B/3010ms | 140162 B/s | Callbacks: 103 | Max gap: 80 ms | Last audio: 42 ms ago | Rate: 44100 Hz | BT: 2 | Audio: 1 | Heap: 62916 | Min heap: 49460
+[PCM] 405504 B/3011ms | 134674 B/s | Callbacks: 99 | Max gap: 81 ms | Last audio: 54 ms ago | Rate: 44100 Hz | BT: 2 | Audio: 1 | Heap: 61888 | Min heap: 49460
+[PCM] 421888 B/3011ms | 140115 B/s | Callbacks: 103 | Max gap: 89 ms | Last audio: 7 ms ago | Rate: 44100 Hz | BT: 2 | Audio: 1 | Heap: 62916 | Min heap: 49460
+[PCM] 417792 B/3011ms | 138755 B/s | Callbacks: 102 | Max gap: 89 ms | Last audio: 13 ms ago | Rate: 44100 Hz | BT: 2 | Audio: 1 | Heap: 62916 | Min heap: 49460
+[PCM] 405504 B/3011ms | 134674 B/s | Callbacks: 99 | Max gap: 90 ms | Last audio: 24 ms ago | Rate: 44100 Hz | BT: 2 | Audio: 1 | Heap: 62916 | Min heap: 49460
+[PCM] 557056 B/3011ms | 185006 B/s | Callbacks: 136 | Max gap: 79 ms | Last audio: 19 ms ago | Rate: 44100 Hz | BT: 2 | Audio: 1 | Heap: 62916 | Min heap: 49460
+[PCM] 532480 B/3011ms | 176844 B/s | Callbacks: 130 | Max gap: 72 ms | Last audio: 11 ms ago | Rate: 44100 Hz | BT: 2 | Audio: 1 | Heap: 62916 | Min heap: 49460
+
 ## Connected to android over bluetooth
 
 [BT EVENT] Audio state: 1
