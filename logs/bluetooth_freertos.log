@@ -1,0 +1,42 @@
+## Connected via macbook with even worse stuttering
+
+[BT EVENT] Audio state: 1
+[PCM] in 64822 B/s | out 42540 B/s | Callbacks: 16 | Max gap: 130 ms | Last audio: 10 ms ago | Rate: 44100 Hz | Ring: 22528 | Drops: 0 B | Underruns: 2 | BT: 2 | Audio: 1 | Heap: 86904 | Min heap: 79180
+[PCM] in 153954 B/s | out 137748 B/s | Callbacks: 38 | Max gap: 176 ms | Last audio: 9 ms ago | Rate: 44100 Hz | Ring: 10240 | Drops: 28672 B | Underruns: 5 | BT: 2 | Audio: 1 | Heap: 85876 | Min heap: 79180
+[PCM] in 182314 B/s | out 146864 B/s | Callbacks: 45 | Max gap: 175 ms | Last audio: 100 ms ago | Rate: 44100 Hz | Ring: 5120 | Drops: 40960 B | Underruns: 4 | BT: 2 | Audio: 1 | Heap: 86904 | Min heap: 79180
+[PCM] in 178263 B/s | out 135723 B/s | Callbacks: 44 | Max gap: 178 ms | Last audio: 72 ms ago | Rate: 44100 Hz | Ring: 11264 | Drops: 36864 B | Underruns: 5 | BT: 2 | Audio: 1 | Heap: 86904 | Min heap: 79180
+[PCM] in 182314 B/s | out 137748 B/s | Callbacks: 45 | Max gap: 176 ms | Last audio: 49 ms ago | Rate: 44100 Hz | Ring: 15360 | Drops: 40960 B | Underruns: 5 | BT: 2 | Audio: 1 | Heap: 86904 | Min heap: 79180
+[PCM] in 182314 B/s | out 138761 B/s | Callbacks: 45 | Max gap: 176 ms | Last audio: 9 ms ago | Rate: 44100 Hz | Ring: 22528 | Drops: 36864 B | Underruns: 5 | BT: 2 | Audio: 1 | Heap: 86904 | Min heap: 79180
+[PCM] in 158005 B/s | out 137748 B/s | Callbacks: 39 | Max gap: 177 ms | Last audio: 0 ms ago | Rate: 44100 Hz | Ring: 10240 | Drops: 32768 B | Underruns: 5 | BT: 2 | Audio: 1 | Heap: 86904 | Min heap: 79180
+[PCM] in 166108 B/s | out 139774 B/s | Callbacks: 41 | Max gap: 175 ms | Last audio: 1 ms ago | Rate: 44100 Hz | Ring: 4096 | Drops: 32768 B | Underruns: 5 | BT: 2 | Audio: 1 | Heap: 85792 | Min heap: 79180
+[PCM] in 178263 B/s | out 141800 B/s | Callbacks: 44 | Max gap: 173 ms | Last audio: 149 ms ago | Rate: 44100 Hz | Ring: 0 | Drops: 40960 B | Underruns: 5 | BT: 2 | Audio: 1 | Heap: 86904 | Min heap: 79180
+[PCM] in 182314 B/s | out 137748 B/s | Callbacks: 45 | Max gap: 175 ms | Last audio: 146 ms ago | Rate: 44100 Hz | Ring: 0 | Drops: 45056 B | Underruns: 4 | BT: 2 | Audio: 1 | Heap: 86904 | Min heap: 79180
+[PCM] in 178263 B/s | out 140787 B/s | Callbacks: 44 | Max gap: 179 ms | Last audio: 131 ms ago | Rate: 44100 Hz | Ring: 1024 | Drops: 36864 B | Underruns: 5 | BT: 2 | Audio: 1 | Heap: 86904 | Min heap: 79180
+[PCM] in 182314 B/s | out 137748 B/s | Callbacks: 45 | Max gap: 175 ms | Last audio: 101 ms ago | Rate: 44100 Hz | Ring: 5120 | Drops: 40960 B | Underruns: 5 | BT: 2 | Audio: 1 | Heap: 86904 | Min heap: 79180
+[PCM] in 178263 B/s | out 136735 B/s | Callbacks: 44 | Max gap: 179 ms | Last audio: 79 ms ago | Rate: 44100 Hz | Ring: 10240 | Drops: 36864 B | Underruns: 5 | BT: 2 | Audio: 1 | Heap: 86904 | Min heap: 79180
+[PCM] in 182314 B/s | out 137748 B/s | Callbacks: 45 | Max gap: 179 ms | Last audio: 57 ms ago | Rate: 44100 Hz | Ring: 14336 | Drops: 40960 B | Underruns: 5 | BT: 2 | Audio: 1 | Heap: 86904 | Min heap: 79180
+[PCM] in 174211 B/s | out 138761 B/s | Callbacks: 43 | Max gap: 175 ms | Last audio: 54 ms ago | Rate: 44100 Hz | Ring: 13312 | Drops: 36864 B | Underruns: 5 | BT: 2 | Audio: 1 | Heap: 86904 | Min heap: 79180
+[PCM] in 182314 B/s | out 138761 B/s | Callbacks: 45 | Max gap: 173 ms | Last audio: 36 ms ago | Rate: 44100 Hz | Ring: 16384 | Drops: 40960 B | Underruns: 5 | BT: 2 | Audio: 1 | Heap: 86904 | Min heap: 79180
+[PCM] in 178263 B/s | out 136735 B/s | Callbacks: 44 | Max gap: 179 ms | Last audio: 21 ms ago | Rate: 44100 Hz | Ring: 21504 | Drops: 36864 B | Underruns: 5 | BT: 2 | Audio: 1 | Heap: 86904 | Min heap: 79180
+[PCM] in 170160 B/s | out 137748 B/s | Callbacks: 42 | Max gap: 176 ms | Last audio: 6 ms ago | Rate: 44100 Hz | Ring: 21504 | Drops: 32768 B | Underruns: 5 | BT: 2 | Audio: 1 | Heap: 85876 | Min heap: 79180
+[PCM] in 182314 B/s | out 139774 B/s | Callbacks: 45 | Max gap: 176 ms | Last audio: 3 ms ago | Rate: 44100 Hz | Ring: 23552 | Drops: 40960 B | Underruns: 5 | BT: 2 | Audio: 1 | Heap: 85876 | Min heap: 79180
+[PCM] in 170160 B/s | out 138761 B/s | Callbacks: 42 | Max gap: 174 ms | Last audio: 0 ms ago | Rate: 44100 Hz | Ring: 22528 | Drops: 32768 B | Underruns: 5 | BT: 2 | Audio: 1 | Heap: 85852 | Min heap: 79180
+[PCM] in 158005 B/s | out 139774 B/s | Callbacks: 39 | Max gap: 179 ms | Last audio: 0 ms ago | Rate: 44100 Hz | Ring: 4096 | Drops: 36864 B | Underruns: 5 | BT: 2 | Audio: 1 | Heap: 86904 | Min heap: 79180
+[PCM] in 178263 B/s | out 141800 B/s | Callbacks: 44 | Max gap: 179 ms | Last audio: 153 ms ago | Rate: 44100 Hz | Ring: 0 | Drops: 40960 B | Underruns: 5 | BT: 2 | Audio: 1 | Heap: 86904 | Min heap: 79180
+[PCM] in 174211 B/s | out 141800 B/s | Callbacks: 43 | Max gap: 176 ms | Last audio: 136 ms ago | Rate: 44100 Hz | Ring: 0 | Drops: 32768 B | Underruns: 4 | BT: 2 | Audio: 1 | Heap: 86904 | Min heap: 79180
+[PCM] in 170160 B/s | out 137748 B/s | Callbacks: 42 | Max gap: 171 ms | Last audio: 105 ms ago | Rate: 44100 Hz | Ring: 4096 | Drops: 28672 B | Underruns: 5 | BT: 2 | Audio: 1 | Heap: 86904 | Min heap: 79180
+[PCM] in 186365 B/s | out 138761 B/s | Callbacks: 46 | Max gap: 168 ms | Last audio: 90 ms ago | Rate: 44100 Hz | Ring: 7168 | Drops: 45056 B | Underruns: 5 | BT: 2 | Audio: 1 | Heap: 86904 | Min heap: 79180
+[PCM] in 182314 B/s | out 137748 B/s | Callbacks: 45 | Max gap: 173 ms | Last audio: 72 ms ago | Rate: 44100 Hz | Ring: 11264 | Drops: 40960 B | Underruns: 5 | BT: 2 | Audio: 1 | Heap: 86904 | Min heap: 79180
+[PCM] in 182314 B/s | out 137748 B/s | Callbacks: 45 | Max gap: 175 ms | Last audio: 57 ms ago | Rate: 44100 Hz | Ring: 15360 | Drops: 40960 B | Underruns: 5 | BT: 2 | Audio: 1 | Heap: 86904 | Min heap: 79180
+[PCM] in 178263 B/s | out 138761 B/s | Callbacks: 44 | Max gap: 178 ms | Last audio: 31 ms ago | Rate: 44100 Hz | Ring: 18432 | Drops: 36864 B | Underruns: 5 | BT: 2 | Audio: 1 | Heap: 86904 | Min heap: 79180
+[PCM] in 182314 B/s | out 137748 B/s | Callbacks: 45 | Max gap: 177 ms | Last audio: 5 ms ago | Rate: 44100 Hz | Ring: 22528 | Drops: 40960 B | Underruns: 5 | BT: 2 | Audio: 1 | Heap: 86904 | Min heap: 79180
+[PCM] in 158005 B/s | out 137748 B/s | Callbacks: 39 | Max gap: 179 ms | Last audio: 5 ms ago | Rate: 44100 Hz | Ring: 14336 | Drops: 28672 B | Underruns: 5 | BT: 2 | Audio: 1 | Heap: 85876 | Min heap: 79180
+[PCM] in 174211 B/s | out 139774 B/s | Callbacks: 43 | Max gap: 176 ms | Last audio: 0 ms ago | Rate: 44100 Hz | Ring: 8192 | Drops: 40960 B | Underruns: 5 | BT: 2 | Audio: 1 | Heap: 86904 | Min heap: 79180
+[PCM] in 174211 B/s | out 137748 B/s | Callbacks: 43 | Max gap: 175 ms | Last audio: 4 ms ago | Rate: 44100 Hz | Ring: 8192 | Drops: 36864 B | Underruns: 5 | BT: 2 | Audio: 1 | Heap: 85852 | Min heap: 79180
+[PCM] in 198520 B/s | out 177250 B/s | Callbacks: 49 | Max gap: 66 ms | Last audio: 17 ms ago | Rate: 44100 Hz | Ring: 17408 | Drops: 12288 B | Underruns: 0 | BT: 2 | Audio: 1 | Heap: 86904 | Min heap: 79180
+[PCM] in 178263 B/s | out 176237 B/s | Callbacks: 44 | Max gap: 46 ms | Last audio: 5 ms ago | Rate: 44100 Hz | Ring: 19456 | Drops: 0 B | Underruns: 0 | BT: 2 | Audio: 1 | Heap: 86904 | Min heap: 79180
+[PCM] in 174211 B/s | out 176237 B/s | Callbacks: 43 | Max gap: 27 ms | Last audio: 19 ms ago | Rate: 44100 Hz | Ring: 17408 | Drops: 0 B | Underruns: 0 | BT: 2 | Audio: 1 | Heap: 86904 | Min heap: 79180
+[PCM] in 178263 B/s | out 176237 B/s | Callbacks: 44 | Max gap: 28 ms | Last audio: 7 ms ago | Rate: 44100 Hz | Ring: 19456 | Drops: 0 B | Underruns: 0 | BT: 2 | Audio: 1 | Heap: 86904 | Min heap: 79180
+[PCM] in 174211 B/s | out 176237 B/s | Callbacks: 43 | Max gap: 28 ms | Last audio: 20 ms ago | Rate: 44100 Hz | Ring: 17408 | Drops: 0 B | Underruns: 0 | BT: 2 | Audio: 1 | Heap: 85828 | Min heap: 79180
+[PCM] in 178263 B/s | out 177250 B/s | Callbacks: 44 | Max gap: 30 ms | Last audio: 9 ms ago | Rate: 44100 Hz | Ring: 18432 | Drops: 0 B | Underruns: 0 | BT: 2 | Audio: 1 | Heap: 86904 | Min heap: 79180
+[PCM] in 174211 B/s | out 175224 B/s | Callbacks: 43 | Max gap: 33 ms | Last audio: 22 ms ago | Rate: 44100 Hz | Ring: 17408 | Drops: 0 B | Underruns: 0 | BT: 2 | Audio: 1 | Heap: 85876 | Min heap: 79180
