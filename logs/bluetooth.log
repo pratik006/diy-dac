@@ -1,0 +1,55 @@
+## connected to linux PC viaa bluetooth
+
+[BT EVENT] Audio state: 1
+[PCM] 258048 B/3011ms | 85701 B/s | Callbacks: 72 | Max gap: 15990 ms | Last audio: 22 ms ago | Rate: 48000 Hz | BT: 2 | Audio: 1 | Heap: 63800 | Min heap: 49460
+[PCM] 577024 B/3012ms | 191575 B/s | Callbacks: 161 | Max gap: 109 ms | Last audio: 3 ms ago | Rate: 48000 Hz | BT: 2 | Audio: 1 | Heap: 63800 | Min heap: 49460
+[PCM] 475136 B/3010ms | 157852 B/s | Callbacks: 129 | Max gap: 195 ms | Last audio: 41 ms ago | Rate: 48000 Hz | BT: 2 | Audio: 1 | Heap: 63800 | Min heap: 49460
+[PCM] 448512 B/3011ms | 148957 B/s | Callbacks: 99 | Max gap: 91 ms | Last audio: 18 ms ago | Rate: 48000 Hz | BT: 2 | Audio: 1 | Heap: 63800 | Min heap: 49460
+[PCM] 453632 B/3011ms | 150658 B/s | Callbacks: 79 | Max gap: 129 ms | Last audio: 35 ms ago | Rate: 48000 Hz | BT: 2 | Audio: 1 | Heap: 63800 | Min heap: 49460
+[PCM] 492544 B/3011ms | 163581 B/s | Callbacks: 67 | Max gap: 159 ms | Last audio: 66 ms ago | Rate: 48000 Hz | BT: 2 | Audio: 1 | Heap: 63800 | Min heap: 49460
+[PCM] 583680 B/3012ms | 193784 B/s | Callbacks: 76 | Max gap: 180 ms | Last audio: 19 ms ago | Rate: 48000 Hz | BT: 2 | Audio: 1 | Heap: 63800 | Min heap: 49460
+[PCM] 576000 B/3010ms | 191362 B/s | Callbacks: 75 | Max gap: 76 ms | Last audio: 34 ms ago | Rate: 48000 Hz | BT: 2 | Audio: 1 | Heap: 63800 | Min heap: 49460
+[PCM] 499200 B/3011ms | 165792 B/s | Callbacks: 65 | Max gap: 172 ms | Last audio: 0 ms ago | Rate: 48000 Hz | BT: 2 | Audio: 1 | Heap: 57956 | Min heap: 49460
+[PCM] 637440 B/3011ms | 211703 B/s | Callbacks: 83 | Max gap: 135 ms | Last audio: 15 ms ago | Rate: 48000 Hz | BT: 2 | Audio: 1 | Heap: 63800 | Min heap: 49460
+[PCM] 552960 B/3011ms | 183646 B/s | Callbacks: 72 | Max gap: 200 ms | Last audio: 17 ms ago | Rate: 48000 Hz | BT: 2 | Audio: 1 | Heap: 63800 | Min heap: 49460
+[PCM] 552960 B/3011ms | 183646 B/s | Callbacks: 72 | Max gap: 297 ms | Last audio: 66 ms ago | Rate: 48000 Hz | BT: 2 | Audio: 1 | Heap: 63800 | Min heap: 49460
+[PCM] 599040 B/3011ms | 198950 B/s | Callbacks: 78 | Max gap: 267 ms | Last audio: 38 ms ago | Rate: 48000 Hz | BT: 2 | Audio: 1 | Heap: 63800 | Min heap: 49460
+[PCM] 483840 B/3011ms | 160690 B/s | Callbacks: 63 | Max gap: 175 ms | Last audio: 114 ms ago | Rate: 48000 Hz | BT: 2 | Audio: 1 | Heap: 63800 | Min heap: 49460
+[PCM] 606720 B/3011ms | 201501 B/s | Callbacks: 79 | Max gap: 270 ms | Last audio: 124 ms ago | Rate: 48000 Hz | BT: 2 | Audio: 1 | Heap: 63060 | Min heap: 49460
+[PCM] 622080 B/3011ms | 206602 B/s | Callbacks: 81 | Max gap: 204 ms | Last audio: 3 ms ago | Rate: 48000 Hz | BT: 2 | Audio: 1 | Heap: 63800 | Min heap: 49460
+[PCM] 483840 B/3011ms | 160690 B/s | Callbacks: 63 | Max gap: 198 ms | Last audio: 163 ms ago | Rate: 48000 Hz | BT: 2 | Audio: 1 | Heap: 63800 | Min heap: 49460
+[PCM] 629760 B/3011ms | 209153 B/s | Callbacks: 82 | Max gap: 217 ms | Last audio: 23 ms ago | Rate: 48000 Hz | BT: 2 | Audio: 1 | Heap: 63800 | Min heap: 49460
+[PCM] 583680 B/3011ms | 193849 B/s | Callbacks: 76 | Max gap: 172 ms | Last audio: 36 ms ago | Rate: 48000 Hz | BT: 2 | Audio: 1 | Heap: 63800 | Min heap: 49460
+[PCM] 576000 B/3011ms | 191298 B/s | Callbacks: 75 | Max gap: 49 ms | Last audio: 42 ms ago | Rate: 48000 Hz | BT: 2 | Audio: 1 | Heap: 63028 | Min heap: 49460
+[BT EVENT] Audio state: 0
+[BT EVENT] Connection state: 0
+[PCM] 138240 B/3011ms | 45911 B/s | Callbacks: 18 | Max gap: 48 ms | Last audio: 2331 ms ago | Rate: 48000 Hz | BT: 0 | Audio: 0 | Heap: 124156 | Min heap: 49460
+[PCM] 0 B/3011ms | 0 B/s | Callbacks: 0 | Max gap: 0 ms | Last audio: 5342 ms ago | Rate: 48000 Hz | BT: 0 | Audio: 0 | Heap: 124908 | Min heap: 49460
+[PCM] 0 B/3011ms | 0 B/s | Callbacks: 0 | Max gap: 0 ms | Last audio: 8353 ms ago | Rate: 48000 Hz | BT: 0 | Audio: 0 | Heap: 124908 | Min heap: 49460
+[BT EVENT] Connection state: 1
+[I2S] Sample rate 48000 -> 44100 Hz
+[BT EVENT] Connection state: 2
+[PCM] 0 B/3011ms | 0 B/s | Callbacks: 0 | Max gap: 0 ms | Last audio: 11364 ms ago | Rate: 44100 Hz | BT: 2 | Audio: 0 | Heap: 63788 | Min heap: 49460
+
+## Connected to android over bluetooth
+
+[BT EVENT] Audio state: 1
+[PCM] 89600 B/3011ms | 29757 B/s | Callbacks: 35 | Max gap: 13871 ms | Last audio: 10 ms ago | Rate: 44100 Hz | BT: 2 | Audio: 1 | Heap: 63788 | Min heap: 49460
+[PCM] 529920 B/3011ms | 175994 B/s | Callbacks: 207 | Max gap: 26 ms | Last audio: 11 ms ago | Rate: 44100 Hz | BT: 2 | Audio: 1 | Heap: 63788 | Min heap: 49460
+[PCM] 532480 B/3011ms | 176844 B/s | Callbacks: 208 | Max gap: 24 ms | Last audio: 10 ms ago | Rate: 44100 Hz | BT: 2 | Audio: 1 | Heap: 63788 | Min heap: 49460
+[PCM] 532480 B/3011ms | 176844 B/s | Callbacks: 208 | Max gap: 27 ms | Last audio: 2 ms ago | Rate: 44100 Hz | BT: 2 | Audio: 1 | Heap: 63788 | Min heap: 49460
+[PCM] 529920 B/3011ms | 175994 B/s | Callbacks: 207 | Max gap: 26 ms | Last audio: 10 ms ago | Rate: 44100 Hz | BT: 2 | Audio: 1 | Heap: 63788 | Min heap: 49460
+[PCM] 532480 B/3011ms | 176844 B/s | Callbacks: 208 | Max gap: 26 ms | Last audio: 2 ms ago | Rate: 44100 Hz | BT: 2 | Audio: 1 | Heap: 63788 | Min heap: 49460
+[PCM] 529920 B/3011ms | 175994 B/s | Callbacks: 207 | Max gap: 27 ms | Last audio: 9 ms ago | Rate: 44100 Hz | BT: 2 | Audio: 1 | Heap: 63788 | Min heap: 49460
+[PCM] 532480 B/3011ms | 176844 B/s | Callbacks: 208 | Max gap: 25 ms | Last audio: 1 ms ago | Rate: 44100 Hz | BT: 2 | Audio: 1 | Heap: 63788 | Min heap: 49460
+[PCM] 529920 B/3011ms | 175994 B/s | Callbacks: 207 | Max gap: 24 ms | Last audio: 1 ms ago | Rate: 44100 Hz | BT: 2 | Audio: 1 | Heap: 63788 | Min heap: 49460
+[PCM] 527360 B/3012ms | 175086 B/s | Callbacks: 206 | Max gap: 26 ms | Last audio: 22 ms ago | Rate: 44100 Hz | BT: 2 | Audio: 1 | Heap: 63084 | Min heap: 49460
+[PCM] 535040 B/3010ms | 177754 B/s | Callbacks: 209 | Max gap: 25 ms | Last audio: 7 ms ago | Rate: 44100 Hz | BT: 2 | Audio: 1 | Heap: 63788 | Min heap: 49460
+[PCM] 529920 B/3011ms | 175994 B/s | Callbacks: 207 | Max gap: 24 ms | Last audio: 10 ms ago | Rate: 44100 Hz | BT: 2 | Audio: 1 | Heap: 63144 | Min heap: 49460
+[PCM] 529920 B/3011ms | 175994 B/s | Callbacks: 207 | Max gap: 26 ms | Last audio: 9 ms ago | Rate: 44100 Hz | BT: 2 | Audio: 1 | Heap: 63144 | Min heap: 49460
+[PCM] 532480 B/3011ms | 176844 B/s | Callbacks: 208 | Max gap: 29 ms | Last audio: 14 ms ago | Rate: 44100 Hz | BT: 2 | Audio: 1 | Heap: 63144 | Min heap: 49460
+[PCM] 532480 B/3011ms | 176844 B/s | Callbacks: 208 | Max gap: 27 ms | Last audio: 6 ms ago | Rate: 44100 Hz | BT: 2 | Audio: 1 | Heap: 63788 | Min heap: 49460
+[PCM] 529920 B/3011ms | 175994 B/s | Callbacks: 207 | Max gap: 25 ms | Last audio: 13 ms ago | Rate: 44100 Hz | BT: 2 | Audio: 1 | Heap: 63144 | Min heap: 49460
+[PCM] 529920 B/3011ms | 175994 B/s | Callbacks: 207 | Max gap: 27 ms | Last audio: 11 ms ago | Rate: 44100 Hz | BT: 2 | Audio: 1 | Heap: 63788 | Min heap: 49460
+[BT EVENT] Audio state: 0
+[PCM] 424960 B/3011ms | 141135 B/s | Callbacks: 166 | Max gap: 27 ms | Last audio: 622 ms ago | Rate: 44100 Hz | BT: 2 | Audio: 0 | Heap: 63788 | Min heap: 49460
