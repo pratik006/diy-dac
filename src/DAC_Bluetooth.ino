@@ -1,6 +1,6 @@
 #include <Arduino.h>
 #include <ESP_I2S.h>
-#include "BluetoothA2DPSink.h"
+#include "BluetoothA2DPSinkQueued.h"
 #include "esp_a2dp_api.h"
 
 // =====================================================
@@ -26,7 +26,7 @@ static const i2s_slot_mode_t SLOT_MODE = I2S_SLOT_MODE_STEREO;
 // AUDIO OBJECTS (NO AUDIOTOOLS)
 // =====================================================
 I2SClass i2s;
-BluetoothA2DPSink a2dp_sink(i2s);
+BluetoothA2DPSinkQueued a2dp_sink(i2s);
 
 // =====================================================
 // DIAGNOSTIC DATA
@@ -39,6 +39,8 @@ volatile uint32_t max_callback_gap_ms = 0;
 volatile uint32_t last_callback_ms = 0;
 volatile uint32_t last_audio_ms = 0;
 volatile uint16_t current_sample_rate = SAMPLE_RATE;
+volatile uint16_t pending_sample_rate = SAMPLE_RATE;
+uint16_t applied_sample_rate = SAMPLE_RATE;
 
 volatile int connection_state = -1;
 volatile int audio_state = -1;
@@ -77,6 +79,7 @@ void onPcmData(const uint8_t *data, uint32_t len) {
 void onSampleRate(uint16_t rate) {
   portENTER_CRITICAL(&diagMux);
   current_sample_rate = rate;
+  pending_sample_rate = rate;
   portEXIT_CRITICAL(&diagMux);
 }
 
@@ -131,6 +134,11 @@ void setup() {
   a2dp_sink.set_on_audio_state_changed(onAudioState);
   a2dp_sink.set_auto_reconnect(false);
 
+  a2dp_sink.set_task_core(1);
+  a2dp_sink.set_task_priority(5);
+  a2dp_sink.set_i2s_ringbuffer_size(48 * 1024);
+  a2dp_sink.set_i2s_ringbuffer_prefetch_percent(60);
+
   a2dp_sink.start("Altec_BT_DAC");
   Serial.println("[BT] Started as Altec_BT_DAC");
 
@@ -142,6 +150,16 @@ void setup() {
 // =====================================================
 void loop() {
   uint32_t now = millis();
+
+  uint16_t wanted = pending_sample_rate;
+  if (wanted != applied_sample_rate && wanted >= 8000) {
+    if (i2s.configureTX(wanted, BIT_WIDTH, SLOT_MODE)) {
+      Serial.printf("[I2S] Sample rate %u -> %u Hz\n", applied_sample_rate, wanted);
+      applied_sample_rate = wanted;
+    } else {
+      Serial.printf("[I2S] configureTX(%u) failed\n", wanted);
+    }
+  }
 
   int conn;
   int audio;
@@ -161,7 +179,7 @@ void loop() {
     previous_audio_state = audio;
   }
 
-  if (now - previous_report_ms >= 250) {
+  if (now - previous_report_ms >= 3000) {
     uint32_t interval = now - previous_report_ms;
     previous_report_ms = now;
 
