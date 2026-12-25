@@ -150,6 +150,7 @@ void setup() {
     a2dp_sink.set_sample_rate_callback(onSampleRate);
     a2dp_sink.set_auto_reconnect(false);
 
+    a2dp_sink.set_volume(50);
     a2dp_sink.start("Altec_BT_DAC");
 }
 
